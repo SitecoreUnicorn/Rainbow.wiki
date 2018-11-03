@@ -1,1 +1,3 @@
 # Path Length limitations and Rainbow Settings
+
+For historical reasons, Windows has a limitation on the length of file system paths. It is 248 characters. And while newer versions of Windows [OS has settings that can disable this limit](https://blogs.msdn.microsoft.com/jeremykuhne/2016/07/30/net-4-6-2-and-long-paths-on-windows-10/), the limit is still enforced in quite a lot of tooling in the ecosystem today. Most notably
